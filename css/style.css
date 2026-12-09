@@ -657,7 +657,7 @@ a.footer-contact-value:hover {
 }
 .phone {
     width: auto;
-    max-height: 700px;
+    max-height: 672px;
     object-fit: cover;
     border-radius: 20px;
     margin: 0;
@@ -779,19 +779,6 @@ a.footer-contact-value:hover {
         text-align: center;
     }
 
-    .hero__phones {
-        left: 0;
-        gap: 10px;
-        transform: translateX(65px);
-        transform-origin: top left;
-        inset: 0;
-        opacity: 1;
-    }
-
-    .phone {
-        max-height: 620px;
-    }
-
     .development {
         padding: 40px 0 28px;
     }
@@ -881,52 +868,20 @@ a.footer-contact-value:hover {
         width: 100%;
     }
 
-    .hero__phones .phone {
-        width: 165px;
-        object-fit: cover;
+    .hero__phones {
+        left: 0;
+        gap: 10px;
+        transform: translateX(130px) rotate(-12deg);
+        transform-origin: top left;
+        inset: 0;
+        opacity: 1;
     }
 
-    .hero__phones .phone:nth-child(1) {
-        left: 390px;
-        top: -30.44px;
-        width: 137.93px;
-        height: 298.66px;
+    .phone {
+        max-height: 298px;
     }
 
-    .hero__phones .phone:nth-child(2) {
-        left: 543.17px;
-        top: -63px;
-        width: 137.93px;
-        height: 298.66px;
-    }
-
-    .hero__phones .phone:nth-child(3) {
-        left: 454.54px;
-        top: 270.03px;
-        width: 146.55px;
-        height: 317.33px;
-    }
-
-    .hero__phones .phone:nth-child(4) {
-        left: 608.98px;
-        top: 247.23px;
-        width: 137.93px;
-        height: 298.66px;
-    }
-
-    .hero__phones .phone:nth-child(5) {
-        left: 521.91px;
-        top: 590.16px;
-        width: 137.93px;
-        height: 298.66px;
-    }
-
-    .hero__phones .phone:nth-child(6) {
-        left: 674.96px;
-        top: 557.62px;
-        width: 137.93px;
-        height: 298.66px;
-    }
+        
 }
 
 
@@ -1030,7 +985,7 @@ a.footer-contact-value:hover {
         z-index: 1;
     }
 
-    .hero__phones .phone {
+    .phone {
         position: static;
         width: 100%;
         height: auto;
@@ -1041,11 +996,24 @@ a.footer-contact-value:hover {
         transform: none;
         margin: 0;
     }
+    .hero__phones {
+        left: 48px;
+        margin-top: 16px;
+        gap: 10px;
+        transform: translateX(0px) rotate(-12deg);
+        transform-origin: top left;
+        inset: 0;
+        opacity: 1;
+    }
 
+    .phone {
+        max-height: 271.17;
+
+    }
     /* ФОРМА */
     .hero__form-wrapper {
         order: 4;
-        position: relative;
+        position: absolute;
         top: auto;
         left: auto;
         width: 100%;
@@ -1058,6 +1026,7 @@ a.footer-contact-value:hover {
         background: #ffffff;
         border-radius: 20px;
         box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+        margin-top: 70px;
     }
 
     .form-title {
